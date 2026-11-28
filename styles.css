@@ -179,8 +179,11 @@ a:hover { color: var(--pitch); }
 .actions {
   display: flex;
   flex-wrap: wrap;
-  gap: .9rem;
+  align-items: center;
+  gap: 1rem 1.75rem;
 }
+.hero-link { color: var(--chalk); font-weight: 600; text-underline-offset: 4px; }
+.hero-link:hover { color: var(--bib); }
 
 /* Buttons */
 .btn {

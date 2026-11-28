@@ -98,7 +98,6 @@ def page(title, description, canonical, body, og_type="website"):
       </a>
       <nav aria-label="Main">
         <ul>
-          <li><a href="/#why">Why</a></li>
           <li><a href="/#scholarships">Scholarships</a></li>
           <li><a href="/updates/">Updates</a></li>
           <li><a href="/#faq">FAQ</a></li>
