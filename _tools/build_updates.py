@@ -113,7 +113,7 @@ def page(title, description, canonical, body, og_type="website"):
   <footer class="site-footer">
     <div class="wrap">
       <p>Touch Rugby for You is a nonprofit public benefit corporation and a 501(c)(3) tax-exempt organization. EIN 43-2815674.</p>
-      <p><a class="footer-link" href="https://www.instagram.com/touchrugbyforyou/" rel="noopener">@touchrugbyforyou</a> &middot; <a class="footer-link" href="/feed.xml">RSS</a></p>
+      <p><a class="footer-link" href="https://www.instagram.com/touchrugbyforyou/" rel="noopener">@touchrugbyforyou</a> &middot; <a class="footer-link" href="https://www.linkedin.com/company/touch-rugby-for-you/" rel="noopener">LinkedIn</a> &middot; <a class="footer-link" href="/feed.xml">RSS</a></p>
       <p>&copy; {datetime.date.today().year} Touch Rugby for You</p>
     </div>
   </footer>

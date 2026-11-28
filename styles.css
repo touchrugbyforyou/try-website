@@ -519,6 +519,7 @@ button.btn { font: inherit; font-weight: 600; cursor: pointer; }
   margin-block: .4rem;
 }
 .social a:hover { color: var(--bib); }
+.social a + a { margin-left: 1.25rem; }
 
 /* Small screens */
 @media (max-width: 860px) {
