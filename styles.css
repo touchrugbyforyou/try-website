@@ -504,6 +504,14 @@ button.btn { font: inherit; font-weight: 600; cursor: pointer; }
 .footer-link { color: var(--chalk); }
 .footer-link:hover { color: var(--bib); }
 
+/* Candid Seal of Transparency */
+.candid-seal { display: inline-block; line-height: 0; }
+.candid-seal img { height: 72px; width: auto; }
+.seal-row { display: flex; align-items: center; gap: 1rem; font-size: 1rem; color: var(--muted); }
+.seal-dialog .candid-seal img { height: 56px; }
+.seal-dialog { margin: 0 0 1.25rem; }
+.seal-footer { margin-top: .5rem; }
+
 /* Footer */
 .site-footer {
   background: var(--ink);
