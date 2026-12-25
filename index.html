@@ -56,75 +56,13 @@
       "publisher": {
         "@id": "https://touchrugbyforyou.org/#org"
       }
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://touchrugbyforyou.org/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Can I donate so a specific player gets a scholarship?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. To keep TRY fair and keep gifts tax-deductible, donors can't choose who receives a scholarship. Every scholarship is decided by our independent review committee based on financial need."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my donation tax-deductible?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. TRY is a 501(c)(3) tax-exempt organization (EIN 43-2815674), so donations are tax-deductible to the extent allowed by law. You'll get a receipt for every gift."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will my employer match my gift?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Many employers match donations to 501(c)(3) nonprofits, often dollar for dollar. Check your company's giving portal or ask HR. After you donate, submit a match request using our EIN, 43-2815674."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How are scholarship recipients chosen?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "An independent committee of people who don't play touch rugby scores every application, with financial need weighed first. If a committee member has a personal connection to an applicant for any reason, they sit out that decision. TRY's officers (our CEO, CFO, and Secretary) never see applications and have no part in selecting recipients."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "When will scholarships open?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We're raising money first. Once we know how much is in the scholarship fund, we'll choose our first tournament: either the 2027 USA Touch Nationals or the 2028 Touch World Cup. We'll announce the application window here and on Instagram at @touchrugbyforyou ."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can board members or their families apply?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. To avoid any conflict of interest, TRY board members and their immediate families aren't eligible for scholarships."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I volunteer with TRY?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. TRY is run entirely by volunteers, so there's plenty to do, and most of it can be done remotely on your own schedule: Website: design, writing, and small code updates; Social media: photos, videos, graphics, and posts for Instagram; Grant research: finding foundations and programs that fit TRY, and helping write applications; Fundraising and partnerships: connecting us with clubs, tournaments, and companies; Behind the scenes: bookkeeping, data entry, and keeping our records tidy Volunteer through work? Many employers give paid volunteer hours, and some donate to the nonprofit for every hour you log. Track your time with TRY in your company's giving portal (such as Benevity or YourCause), and your hours can turn into a grant for the scholarship fund. To get started, email contact@touchrugbyforyou.org with what you'd like to help with."
-          }
-        }
-      ]
     }
   ]
 }
   </script>
   <link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261222a">
+  <link rel="stylesheet" href="styles.css?v=20261224a">
   <script async src="https://widgets.givebutter.com/latest.umd.cjs?acct=2XNsycmCePTp1ATm&amp;p=other"></script>
 </head>
 <body>
@@ -132,17 +70,21 @@
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="Touch Rugby for You, home">
+      <a class="brand" href="/" aria-label="Touch Rugby for You, home">
         <img src="favicon.svg" alt="" width="32" height="32">
         <span>Touch Rugby for You</span>
       </a>
       <nav aria-label="Main">
+        <!-- nav:start -->
         <ul>
-          <li><a href="#scholarships">Scholarships</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/scholarships/">Scholarships</a></li>
+          <li><a href="/get-involved/">Get involved</a></li>
           <li><a href="/updates/">Updates</a></li>
-          <li><a href="#faq">FAQ</a></li>
-          <li><a class="nav-donate" href="https://givebutter.com/touch-rugby-for-you" data-gb-donate rel="noopener" data-goatcounter-click="donate-nav" data-goatcounter-title="Clicked Donate (nav)">Donate</a></li>
+          <li><a href="/faq/">FAQ</a></li>
+          <li><a class="nav-donate" href="/donate/" data-gb-donate data-goatcounter-click="donate-nav" data-goatcounter-title="Clicked Donate (nav)">Donate</a></li>
         </ul>
+        <!-- nav:end -->
       </nav>
     </div>
   </header>
@@ -153,8 +95,8 @@
         <h1>Every player deserves a try.</h1>
         <p class="lede">Touch Rugby for You (TRY) funds need-based scholarships for tournament entry, travel, and lodging, so cost isn't what decides who gets to compete.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="https://givebutter.com/touch-rugby-for-you" data-gb-donate rel="noopener" data-goatcounter-click="donate-hero" data-goatcounter-title="Clicked Donate (hero)">Donate</a>
-          <a class="hero-link" href="#scholarships">How scholarships work <span aria-hidden="true">&darr;</span></a>
+          <a class="btn btn-primary" href="/donate/" data-gb-donate data-goatcounter-click="donate-hero" data-goatcounter-title="Clicked Donate (hero)">Donate</a>
+          <a class="hero-link" href="/scholarships/">How scholarships work <span aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
     </section>
@@ -174,6 +116,7 @@
         <div class="prose">
           <p>In the US, touch rugby runs on players' own money. Every tournament means an entry fee, and the big ones mean flights and hotel rooms on top. For a lot of good players, that adds up to staying home.</p>
           <p>TRY raises money from people who care about the sport and turns it into scholarships, awarded on financial need through an open application. Many of our supporters' employers match their gifts, so each donation can go twice as far.</p>
+          <p><a class="more-link" href="/about/">More about TRY and how it's run <span aria-hidden="true">&rarr;</span></a></p>
         </div>
       </div>
     </section>
@@ -199,6 +142,7 @@
             <p>You compete. Afterward, we may ask you to share a few words about the experience.</p>
           </li>
         </ol>
+        <p class="more-link-row"><a class="more-link" href="/scholarships/">Who can apply, what's covered, and when applications open <span aria-hidden="true">&rarr;</span></a></p>
         <div class="notice">
           <p><strong>Applications aren't open yet.</strong> The first scholarship cycle is coming soon. In the meantime, <button type="button" class="link-btn" data-open-game data-goatcounter-click="game-open-scholarships" data-goatcounter-title="Opened game from Scholarships">play a mini-game while you wait</button>.</p>
         </div>
@@ -210,65 +154,21 @@
         <h2>Support TRY</h2>
         <div class="prose">
           <p>Every gift goes into the scholarship fund and helps a player who couldn't otherwise afford it get to a tournament. Donations are tax-deductible to the extent allowed by law.</p>
-          <p><a class="btn btn-primary" href="https://givebutter.com/touch-rugby-for-you" data-gb-donate rel="noopener" data-goatcounter-click="donate-support" data-goatcounter-title="Clicked Donate (Support)">Donate to TRY</a></p>
-          <p><strong>Check your employer's matching program.</strong> Many companies match employee donations to nonprofits, often dollar for dollar. After you give, a quick match request using our EIN, 43-2815674, can double what reaches players.</p>
+          <p><a class="btn btn-primary" href="/donate/" data-gb-donate data-goatcounter-click="donate-support" data-goatcounter-title="Clicked Donate (Support)">Donate to TRY</a></p>
+          <p><strong>Check your employer's matching program.</strong> Many companies match employee donations to nonprofits, often dollar for dollar. After you give, a quick match request using our EIN, 43-2815674, can double what reaches players. <a href="/donate/#match" data-goatcounter-click="match-steps" data-goatcounter-title="Clicked matching steps">See how to request a match</a>.</p>
           <p class="seal-row"><a class="candid-seal" href="https://app.candid.org/profile/16791278/touch-rugby-for-you-43-2815674/?pkId=898a40c8-8865-44ac-a9d6-4d2c66f50550" target="_blank" rel="noopener" data-goatcounter-click="candid-support" data-goatcounter-title="Clicked Candid seal (candid-support)"><img src="https://widgets.guidestar.org/prod/v1/pdp/transparency-seal/16791278/svg" alt="Candid 2026 Bronze Seal of Transparency for Touch Rugby for You" loading="lazy"></a><span>TRY holds a 2026 Candid Bronze Seal of Transparency. <a href="https://app.candid.org/profile/16791278/touch-rugby-for-you/?pkId=898a40c8-8865-44ac-a9d6-4d2c66f50550&amp;isActive=true" target="_blank" rel="noopener">See our Candid profile</a>.</span></p>
           <p>Not ready to give? <button type="button" class="link-btn" data-open-game data-goatcounter-click="game-open-support" data-goatcounter-title="Opened game from Support">Play our touch rugby mini-game</button>.</p>
         </div>
       </div>
     </section>
 
-    <section class="band band-chalk" id="faq">
-      <div class="wrap two-col">
-        <h2>Questions</h2>
-        <div class="faq">
-          <details>
-            <summary>Can I donate so a specific player gets a scholarship?</summary>
-            <p>No. To keep TRY fair and keep gifts tax-deductible, donors can't choose who receives a scholarship. Every scholarship is decided by our independent review committee based on financial need.</p>
-          </details>
-          <details>
-            <summary>Is my donation tax-deductible?</summary>
-            <p>Yes. TRY is a 501(c)(3) tax-exempt organization (EIN 43-2815674), so donations are tax-deductible to the extent allowed by law. You'll get a receipt for every gift.</p>
-          </details>
-          <details>
-            <summary>Will my employer match my gift?</summary>
-            <p>Many employers match donations to 501(c)(3) nonprofits, often dollar for dollar. Check your company's giving portal or ask HR. After you donate, submit a match request using our EIN, 43-2815674.</p>
-          </details>
-          <details>
-            <summary>How are scholarship recipients chosen?</summary>
-            <p>An independent committee of people who don't play touch rugby scores every application, with financial need weighed first. If a committee member has a personal connection to an applicant for any reason, they sit out that decision. TRY's officers (our CEO, CFO, and Secretary) never see applications and have no part in selecting recipients.</p>
-          </details>
-          <details>
-            <summary>When will scholarships open?</summary>
-            <p>We're raising money first. Once we know how much is in the scholarship fund, we'll choose our first tournament: either the 2027 USA Touch Nationals or the 2028 Touch World Cup. We'll announce the application window here and on Instagram at <a href="https://www.instagram.com/touchrugbyforyou/" rel="noopener">@touchrugbyforyou</a>.</p>
-          </details>
-          <details>
-            <summary>Can board members or their families apply?</summary>
-            <p>No. To avoid any conflict of interest, TRY board members and their immediate families aren't eligible for scholarships.</p>
-          </details>
-          <details>
-            <summary>Can I volunteer with TRY?</summary>
-            <p>Yes. TRY is run entirely by volunteers, so there's plenty to do, and most of it can be done remotely on your own schedule:</p>
-            <ul>
-              <li><strong>Website:</strong> design, writing, and small code updates</li>
-              <li><strong>Social media:</strong> photos, videos, graphics, and posts for Instagram</li>
-              <li><strong>Grant research:</strong> finding foundations and programs that fit TRY, and helping write applications</li>
-              <li><strong>Fundraising and partnerships:</strong> connecting us with clubs, tournaments, and companies</li>
-              <li><strong>Behind the scenes:</strong> bookkeeping, data entry, and keeping our records tidy</li>
-            </ul>
-            <p><strong>Volunteer through work?</strong> Many employers give paid volunteer hours, and some donate to the nonprofit for every hour you log. Track your time with TRY in your company's giving portal (such as Benevity or YourCause), and your hours can turn into a grant for the scholarship fund.</p>
-            <p>To get started, email <a href="mailto:contact@touchrugbyforyou.org?subject=Volunteering%20with%20TRY" data-goatcounter-click="email-click-volunteer" data-goatcounter-title="Clicked email (volunteer FAQ)">contact@touchrugbyforyou.org</a> with what you'd like to help with.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section class="band" id="contact">
+    <section class="band band-chalk" id="contact">
       <div class="wrap two-col">
         <h2>Who we are</h2>
         <div class="prose">
           <p>TRY is run by a volunteer board that includes touch rugby players and members from outside the touch community, so scholarship decisions get an independent perspective.</p>
           <p>Questions, partnership ideas, or want to volunteer? Email <a href="mailto:contact@touchrugbyforyou.org" data-goatcounter-click="email-click" data-goatcounter-title="Clicked email">contact@touchrugbyforyou.org</a> or follow us on Instagram at <a href="https://www.instagram.com/touchrugbyforyou/" rel="noopener" data-goatcounter-click="instagram-click" data-goatcounter-title="Clicked Instagram">@touchrugbyforyou</a>.</p>
+          <p><a class="more-link" href="/about/">About TRY <span aria-hidden="true">&rarr;</span></a> &nbsp; <a class="more-link" href="/get-involved/">Get involved <span aria-hidden="true">&rarr;</span></a> &nbsp; <a class="more-link" href="/faq/">FAQ <span aria-hidden="true">&rarr;</span></a></p>
           <dl class="org-details">
             <div><dt>Legal name</dt><dd>Touch Rugby for You</dd></div>
             <div><dt>EIN (Charity ID)</dt><dd>43-2815674</dd></div>
@@ -279,7 +179,7 @@
       </div>
     </section>
     <!-- updates:start -->
-    <section class="band band-chalk" id="updates">
+    <section class="band" id="updates">
       <div class="wrap two-col">
         <h2>Latest updates</h2>
         <div>
@@ -364,7 +264,7 @@
       dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
     })();
   </script>
-  <script src="game.js?v=20261222a"></script>
+  <script src="game.js?v=20261224a"></script>
   <script data-goatcounter="https://touchrugbyforyou.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -25,7 +25,7 @@ We will continue to increase transparency as our organization grows. We will kee
 
 ## How you can help
 
-- **[Donate.](https://givebutter.com/touch-rugby-for-you)** Every gift goes into the scholarship fund.
+- **[Donate.](/donate/)** Every gift goes into the scholarship fund.
 - **Double it.** Ask your employer to match your gift using our EIN, 43‑2815674.
 - **Share this post** with a teammate, your club, or anyone who loves the game.
 

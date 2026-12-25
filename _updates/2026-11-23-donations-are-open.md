@@ -27,9 +27,9 @@ We're raising money first. Once we know how much is in the scholarship fund, we'
 
 ## How you can help
 
-- **[Donate.](https://givebutter.com/touch-rugby-for-you)** Every gift goes into the scholarship fund. TRY is a 501(c)(3), so donations are tax-deductible to the extent allowed by law.
+- **[Donate.](/donate/)** Every gift goes into the scholarship fund. TRY is a 501(c)(3), so donations are tax-deductible to the extent allowed by law.
 - **Double it.** Many employers match donations to nonprofits, often dollar for dollar. After you give, request a match in your company's giving portal using our EIN, 43‑2815674.
-- **[Volunteer.](/#faq)** We need help with our website, social media, and grant research, and many employers donate to nonprofits for the hours you volunteer.
+- **[Volunteer.](/get-involved/)** We need help with our website, social media, and grant research, and many employers donate to nonprofits for the hours you volunteer.
 - **Share this post** with a teammate, your club, or anyone who loves the game.
 
 Thank you for helping us get started.

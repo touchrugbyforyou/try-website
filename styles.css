@@ -520,6 +520,21 @@ button.btn { font: inherit; font-weight: 600; cursor: pointer; }
 .org-details dd { margin: 0; }
 @media (max-width: 520px) { .org-details div { grid-template-columns: 1fr; gap: .1rem; } }
 
+/* Inner pages */
+.page-wrap { max-width: 46rem; }
+.page h1 { font-family: var(--display); font-weight: 800; letter-spacing: -.02em; font-size: clamp(2.5rem, 6vw, 3.75rem); line-height: 1; color: var(--pitch); margin: 0 0 1.25rem; }
+.page .notice { margin: 0 0 2rem; background: var(--chalk); }
+.page .faq { margin-top: 1rem; }
+.page .donate-form { margin: 0 0 .5rem; min-height: 14rem; }
+.step-list { padding-left: 1.4rem; margin: 0 0 1.1rem; }
+.step-list li { margin-bottom: .75rem; padding-left: .25rem; }
+.page-cta { margin-top: 2.5rem; display: flex; flex-wrap: wrap; gap: .9rem; }
+.btn-outline { border-color: var(--pitch); color: var(--pitch); background: transparent; }
+.btn-outline:hover { background: var(--pitch); color: var(--chalk); }
+.more-link { font-weight: 600; }
+.more-link-row { margin: 1.5rem 0 0; }
+.site-header nav a[aria-current="page"] { color: var(--bib); }
+
 /* Footer */
 .site-footer {
   background: var(--ink);
