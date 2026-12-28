@@ -122,6 +122,24 @@ def page(title, description, canonical, body, og_type="website", current=None, d
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (Google Ads conversion tracking) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TVF2M5G8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){{dataLayer.push(arguments);}}
+    gtag('js', new Date());
+    // Conversions: Donate button clicks and contact or volunteer email clicks
+    document.addEventListener('click', function (e) {{
+      var a = e.target.closest && e.target.closest('a, button');
+      if (!a) return;
+      var href = a.getAttribute('href') || '';
+      if (a.hasAttribute('data-gb-donate') || /givebutter\.com\/touch-rugby-for-you/.test(href)) {{
+        gtag('event', 'conversion', {{'send_to': 'AW-18661990162/RgBcCKmPiNcdEJK-3cJF'}});
+      }} else if (href.indexOf('mailto:contact@touchrugbyforyou.org') === 0) {{
+        gtag('event', 'conversion', {{'send_to': 'AW-18661990162/GKicCKyPiNcdEJK-3cJF'}});
+      }}
+    }}, true);
+  </script>
   <title>{t}</title>
   <meta name="description" content="{d}">
   <link rel="canonical" href="{canonical}">

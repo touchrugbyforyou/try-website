@@ -3,6 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (Google Ads conversion tracking) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TVF2M5G8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    // Conversions: Donate button clicks and contact or volunteer email clicks
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a, button');
+      if (!a) return;
+      var href = a.getAttribute('href') || '';
+      if (a.hasAttribute('data-gb-donate') || /givebutter\.com\/touch-rugby-for-you/.test(href)) {
+        gtag('event', 'conversion', {'send_to': 'AW-18661990162/RgBcCKmPiNcdEJK-3cJF'});
+      } else if (href.indexOf('mailto:contact@touchrugbyforyou.org') === 0) {
+        gtag('event', 'conversion', {'send_to': 'AW-18661990162/GKicCKyPiNcdEJK-3cJF'});
+      }
+    }, true);
+  </script>
   <title>We earned a 2026 Candid Bronze Seal of Transparency | Touch Rugby for You</title>
   <meta name="description" content="Touch Rugby for You has earned a 2026 Bronze Seal of Transparency from Candid. Here&#x27;s what that means and why it matters to us.">
   <link rel="canonical" href="https://touchrugbyforyou.org/updates/candid-bronze-seal/">
@@ -19,7 +37,7 @@
   <link rel="alternate" type="application/rss+xml" title="TRY updates" href="/feed.xml">
   <link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=20261224a">
+  <link rel="stylesheet" href="/styles.css?v=20261228a">
   <script async src="https://widgets.givebutter.com/latest.umd.cjs?acct=2XNsycmCePTp1ATm&amp;p=other"></script>
 </head>
 <body>
