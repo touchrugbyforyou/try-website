@@ -514,11 +514,6 @@ button.btn { font: inherit; font-weight: 600; cursor: pointer; }
 
 /* Mission and organization details */
 .mission { font-size: 1.3rem; line-height: 1.5; color: var(--ink); }
-.org-details { margin: 1.75rem 0 0; padding: 0; border-top: 2px solid var(--pitch); max-width: 40rem; }
-.org-details div { display: grid; grid-template-columns: 11rem 1fr; gap: 1rem; padding: .7rem 0; border-bottom: 1px solid #CCD3C8; }
-.org-details dt { font-weight: 600; color: var(--pitch); }
-.org-details dd { margin: 0; }
-@media (max-width: 520px) { .org-details div { grid-template-columns: 1fr; gap: .1rem; } }
 
 /* Inner pages */
 .page-wrap { max-width: 46rem; }
